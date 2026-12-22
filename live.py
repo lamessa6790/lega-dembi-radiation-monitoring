@@ -25,7 +25,8 @@ st.set_page_config(
 )
 
 PROJECT_DIR = Path(__file__).resolve().parent
-ZIP_PATH = PROJECT_DIR / "solar-radiation-monitoring-v2 (2).zip"
+ZIP_PATH = PROJECT_DIR / "Radiation_Monitoring_Complete.zip"
+#ZIP_PATH = PROJECT_DIR / "solar-radiation-monitoring-v2 (2).zip"
 # YOUR EXISTING BACKGROUND IMAGE
 BACKGROUND_NAME = "lega_dembi_animated_background_slow1"
 IMAGE_EXTENSIONS = [".png", ".jpg", ".jpeg", ".webp"]
