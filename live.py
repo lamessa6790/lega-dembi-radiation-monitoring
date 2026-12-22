@@ -48,8 +48,8 @@ LOW_BATTERY = 3.50
 CRITICAL_BATTERY = 3.25
 ALERT_Z = 5.0
 WATCH_Z = 3.0
-MAX_POINTS = 120
-
+#MAX_POINTS = 120
+MAX_POINTS = 60
 random.seed(42)
 np.random.seed(42)
 
@@ -618,7 +618,8 @@ st.sidebar.caption("Background image: Lega Dembi.")
 # ============================================================
 # 7. LIVE DASHBOARD IN A FRAGMENT
 # ============================================================
-@st.fragment(run_every=5)
+#@st.fragment(run_every=5)
+@st.fragment(run_every=1)
 def live_dashboard():
 
     if system.running:
